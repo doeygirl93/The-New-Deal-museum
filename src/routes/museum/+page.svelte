@@ -183,7 +183,7 @@
         <section id="sources" class="scroll-mt-20 pb-20">
             <h2 class="text-4xl font-bold mb-4">Sources (MLA)</h2>
             <ul class="list-disc ml-6 space-y-2 text-gray-300">
-                <li>Source list goes here…</li>
+                <li>ima finish ts later</li>
             </ul>
         </section>
 
