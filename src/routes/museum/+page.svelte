@@ -165,12 +165,15 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
                 <!-- GALLERY IMAGE SLOT 1 -->
+                 <img src="GD1.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="Harry dud" />
                 <!-- Ideal: CCC workers planting trees -->
 
                 <!-- GALLERY IMAGE SLOT 2 -->
+                 <img src="GD2.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="Harry dud" />
                 <!-- Ideal: WPA workers building roads -->
 
                 <!-- GALLERY IMAGE SLOT 3 -->
+                 <img src="GD3.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="Harry dud" />
                 <!-- Ideal: Social Security card from the 1930s -->
 
             </div>
