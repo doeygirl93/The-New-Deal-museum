@@ -183,7 +183,22 @@
         <section id="sources" class="scroll-mt-20 pb-20">
             <h2 class="text-4xl font-bold mb-4">Sources (MLA)</h2>
             <ul class="list-disc ml-6 space-y-2 text-gray-300">
-                <li>ima finish ts later</li>
+                <li>
+                    Library of Congress. “President Franklin Delano Roosevelt and the New Deal.” Library of Congress, Washington, D.C. 20540 USA, Library of Congress, 2022, www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/franklin-delano-roosevelt-and-the-new-deal/.
+                </li>
+                <li>
+                    “The New Deal | Gilder Lehrman Institute of American History.” Gilderlehrman.org, 2025, www.gilderlehrman.org/history-resources/essays/new-deal.
+                </li>
+                <li>
+                    “Khan Academy.” Khanacademy.org, 2023, www.khanacademy.org/humanities/ap-us-history/period-7/apush-the-new-deal-lesson/a/the-new-deal.
+                </li>
+                <li>
+                    “New Deal.” National Archives, 15 Aug. 2016, www.archives.gov/research/alic/reference/new-deal.html.
+                </li>
+                <li>
+                    Roosevelt House. “The New Deal in New York City, 1933—1943.” Roosevelt House Public Policy Institute at Hunter College, 2025, www.roosevelthouse.hunter.cuny.edu/exhibits/new-deal-new-york-city/.
+                </li>
+
             </ul>
         </section>
 
