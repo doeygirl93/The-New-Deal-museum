@@ -24,17 +24,25 @@
         <section id="what-happened" class="scroll-mt-20">
             <h2 class="text-4xl font-bold mb-4">What Happened?</h2>
             <p class="text-lg leading-relaxed max-w-3xl">
-                The Great Depression began after the stock market crash of 1929, triggering massive unemployment,
-                bank failures, and economic collapse across the United States. By 1933, nearly one in four Americans
-                was out of work, and confidence in the government had collapsed. Franklin D. Roosevelt was elected
-                on a promise to deliver a “New Deal” — a series of programs aimed at Relief, Recovery, and Reform.
+                To understand the New Deal, you must first understand why it even happened in the first place. 
+                The Great Depression began after the stock market crash of 1929, causing  massive unemployment,
+                bank failures, and economic collapse across the United States. 
+                Prior to the New Deal, American engaged with laissez-faire capitalism. That is defined as the idea that 
+                the government should stay out of interfering with the market and let free markets correct themselves.
+                Soon Franklin D. Roosevelt was elected on a promise that he would start the "New Deal". 
+                Which is a series of economic, social and politcal reforms, during 1933 to 1938, aimed at delivering the three Rs. 
+                First R is Relief which aimed to provide immediate help for the unemployed and poor including Job programs and stabilizing crop prices for Farmers.
+                Second is Recovery which aimed to restart the economy which including stablizing and inpecting banks.
+                It also included starting agencies like the NRA to help workers get fair wages, get rid of child labor and set working hours.
+                Finally, Reform which aimed to prevent future depressions which include many agencies, programs that
+                 guarantee back deposits, regulate wall street, establishing social security which is a saftey net for elderly, disabled people and unemployed. 
+                Further it estblished labor rights which protected workers rights to unionize and collectively bargin with employers.
+                The new deal sucessfully expanded the federal goverment's authority and boosted goverment trust. And it created new public expectations of the goverment's responsiblity towards its citizens.
+
             </p>
 
-            <!-- IMAGE SLOT -->
             <div class="mt-6">
-                <!-- ADD IMAGE HERE -->
-                <!-- Ideal image: A dramatic Great Depression breadline photo -->
-                <!-- Example: <img src="/images/breadline.jpg" class="rounded-lg shadow-lg w-full max-w-xl" /> -->
+                <img src="/breadline.jpg" class="rounded-lg shadow-lg w-full max-w-xl" alt="food line" />
             </div>
         </section>
 
@@ -47,37 +55,53 @@
                 <!-- CARD 1 -->
                 <div class="bg-[#1a1a1d] p-6 rounded-xl border border-gray-700">
                     <h3 class="text-2xl font-semibold mb-2">Franklin D. Roosevelt</h3>
-                    <p>President who created and led the New Deal, reshaping the federal government’s role.</p>
-
-                    <!-- IMAGE SLOT -->
-                    <!-- Ideal: FDR giving a Fireside Chat -->
+                    <p class="font-bold font-mono">President who created and led the New Deal, reshaping the federal government’s role.</p>
+                    <br>
+                    <p> He impacted the new deal as he was litteraly the one who created and started it.
+                        He fundamentally expanded the power of the federal government, establishing the expectation 
+                        that the state must intervene the market during economic crises</p>
+                     <img src="FDR.webp" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="prezz" />
                 </div>
 
-                <!-- CARD 2 -->
                 <div class="bg-[#1a1a1d] p-6 rounded-xl border border-gray-700">
                     <h3 class="text-2xl font-semibold mb-2">Eleanor Roosevelt</h3>
-                    <p>Advocated for civil rights, women, and the poor; influenced social welfare programs.</p>
-
-                    <!-- IMAGE SLOT -->
-                    <!-- Ideal: Eleanor Roosevelt speaking or visiting workers -->
+                    <p class="font-bold font-mono">Advocated for civil rights, women, and the poor ultimately influenced social welfare programs.</p>
+                    <br>
+                    <p> 
+                        She seved as the eyes and ears of the admintration and traveled and reported directly to FDR of the struggles of the citizens.
+                        She adocated for the civil rights and youth progras and the inclusion of women and marginalized minorities in New Deal initiatives.
+                        She also happens to be the first lady.
+                    </p>
+                    <img src="ER.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="food line" />
+                    
                 </div>
 
                 <!-- CARD 3 -->
                 <div class="bg-[#1a1a1d] p-6 rounded-xl border border-gray-700">
                     <h3 class="text-2xl font-semibold mb-2">Harry Hopkins</h3>
-                    <p>Directed major relief programs like the WPA and FERA, putting millions back to work.</p>
-
-                    <!-- IMAGE SLOT -->
-                    <!-- Ideal: Hopkins with WPA workers -->
+                    <p class="font-bold font-mono">Directed major relief programs like the WPA and FERA, putting millions back to work.</p>
+                    <br>
+                    <p> 
+                        He made heavy push to get rid of unemployment. he directed billions of dollars in federal aid through the Federal Emergency Relief Administration 
+                        and later led WPA, this put  to work building vital infrastructure and public facilities.
+                    </p>
+                    <img src="HR.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="Harry dud" />
+                
                 </div>
 
                 <!-- CARD 4 -->
                 <div class="bg-[#1a1a1d] p-6 rounded-xl border border-gray-700">
-                    <h3 class="text-2xl font-semibold mb-2">Huey Long</h3>
-                    <p>Critic of the New Deal who pushed for more radical wealth redistribution.</p>
-
-                    <!-- IMAGE SLOT -->
-                    <!-- Ideal: Huey Long giving a speech -->
+                    <h3 class="text-2xl font-semibold mb-2">Frances Perkins </h3>
+                    <p class=" font-bold font-mono">The first woman appointed to the US Cabinet.</p>
+                    <br>
+                    <p> 
+                         As the secratary of labor, She was heavy help the development of the Social Security Act
+                          and the Fair Labor Standards Act. Her work established historic labor rights,
+                           including the first federal minimum wage, maximum hour limits on work weeks, 
+                           and limiting child labor
+                    </p>
+                    <img src="FP.jpg" class="m-3 rounded-lg shadow-lg w-full max-w-xl" alt="Harry dud" />
+                
                 </div>
 
             </div>
@@ -116,10 +140,10 @@
         <section id="today" class="scroll-mt-20">
             <h2 class="text-4xl font-bold mb-4">Connection to Today</h2>
             <p class="text-lg leading-relaxed max-w-3xl">
-                The New Deal’s legacy is visible in modern debates about government spending, stimulus checks,
-                infrastructure bills, and social safety nets. Programs like Social Security, unemployment insurance,
-                and federal job programs all trace their origins to the New Deal. During the COVID-19 pandemic,
-                government relief efforts echoed New Deal strategies to stabilize the economy.
+                The New Deal’s legacy is visible in more modern debates about foverment spending, stimulus checks and social programs. 
+                For example during the COVID 19 pandemic the people expected major goverment relief efforts with strategies that often echoed
+                the New Deal to stablize the economy, 
+                provide employment and help support citzens.
             </p>
         </section>
 
@@ -129,8 +153,8 @@
             <p class="text-lg leading-relaxed max-w-3xl">
                 The New Deal reshaped American expectations of government, establishing the idea that the federal
                 government has a responsibility to protect citizens during economic crises. Understanding the New Deal
-                helps us understand modern political debates, economic policies, and the foundations of the American
-                welfare state.
+                helps us understand the base of modern political debates, economic policies, and the foundations of the American
+                econmic state.
             </p>
         </section>
 
